@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div class="hearts"></div>
+
+<!-- Music -->
+<audio id="bgm" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Lock Screen -->
+<div class="lock" id="lock">
+  <h2>Only for you 💌</h2>
+  <button onclick="unlock()">Unlock ❤️</button>
+</div>
+
+<!-- Main Card -->
+<div class="card hidden" id="card">
+  <h1>Happy Valentine’s Day 💘</h1>
+  <p class="subtitle">my favorite person ❤️</p>
+
+  <div class="photos">
+    <img src="img1.jpg">
+    <img src="img2.jpg">
+  </div>
+
+  <p class="message">
+    With you, even ordinary days feel special 🌸
+  </p>
+
+  <button onclick="showLetter()">Open letter 💖</button>
+  <p id="letter"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

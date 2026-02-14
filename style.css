@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hidden { display: none; }
+
+/* Lock screen */
+.lock {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  animation: pop 1s ease;
+}
+
+.lock button {
+  background: #ff4d6d;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Main card */
+.card {
+  background: white;
+  padding: 25px;
+  width: 330px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  animation: pop 1s ease;
+}
+
+h1 { color: #ff4d6d; }
+.subtitle { color: #555; }
+
+.photos {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.photos img {
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+  animation: fade 2s ease;
+}
+
+.message { color: #444; }
+
+button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+#letter {
+  margin-top: 15px;
+  color: #ff4d6d;
+  font-weight: bold;
+}
+
+/* Animations */
+@keyframes pop {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Floating hearts */
+.hearts::before {
+  content: "💖 💕 💘 💗 ❤️";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  animation: float 10s linear infinite;
+  font-size: 24px;
+  opacity: 0.4;
+}
+
+@keyframes float {
+  from { transform: translateY(100vh); }
+  to { transform: translateY(-100vh); }
+}
